@@ -1,0 +1,41 @@
+# Lingkungan Python dan file otomatis
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Bobot model di atas 100 MB (batas ukuran file GitHub)
+model/distilbert.pt
+model/distilbert/model.safetensors
+
+# Hasil training ulang dan percobaan dari notebook 02
+model_latih_ulang/
+model_coba/
+
+# Folder sementara dan cadangan
+cadangan_*/
+tmp/
+temp/
+
+# Kunci label manual, tidak boleh dilihat sebelum pelabelan selesai
+analisis/kunci_jangan_dibuka.csv
+
+# Dokumen kuliah dan data mahasiswa lain, bukan bagian proyek
+LIST OF FINALE EXAM PROJECT*.xlsx
+UAP*.pdf
+PRD*.pdf
+
+# Versi lama notebook 03, bisa membocorkan kunci label
+arsip/03_analisis_kesalahan.ipynb
+
+# Data: unduh dataset dari Kaggle, lalu data bersih dibuat oleh notebook 01
+dataset/
+data_bersih/
+
+# Ditahan sampai pelabelan manual selesai, karena bisa membocorkan jawabannya
+model/contoh_salah.csv
+analisis/label_manual.csv
+
+# Catatan lama yang hanya disimpan di laptop
+arsip/
+training_log.txt
