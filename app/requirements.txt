@@ -1,0 +1,9 @@
+# Dipakai untuk deploy di Linux tanpa GPU. Python 3.11.
+# Di laptop, pakai .venv yang sudah ada (PyTorch versi CUDA), jangan pasang dari file ini.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+transformers==5.27.1
+numpy==2.4.6
+pandas==3.1.2
+streamlit==1.69.0
+lime==0.2.0.1
