@@ -200,4 +200,5 @@ Folder `dataset/` dan `data_bersih/` tidak ada di repository dan dibuat dengan m
 
 ## Live Demo
 
-Belum tersedia, saat ini dijalankan lokal.
+https://ulasancoursera-bagus.streamlit.app/
+
